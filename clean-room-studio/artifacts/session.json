@@ -1,0 +1,322 @@
+{
+  "format": "storyline-design-example",
+  "version": 1,
+  "title": "Fog Harbor",
+  "source": "Original test story for the independent implementation. Time starts at zero. Each interval includes its start and excludes its end.",
+  "story": {
+    "actors": [
+      {
+        "id": "qing",
+        "name": "Qing",
+        "color": "#dc602c"
+      },
+      {
+        "id": "man",
+        "name": "Man",
+        "color": "#CE581B"
+      },
+      {
+        "id": "zhou",
+        "name": "Zhou",
+        "color": "#3558BA"
+      },
+      {
+        "id": "lan",
+        "name": "Lan",
+        "color": "#8B509D"
+      },
+      {
+        "id": "qiao",
+        "name": "Qiao",
+        "color": "#947321"
+      }
+    ],
+    "locations": [
+      {
+        "id": "root",
+        "name": "Fog Harbor",
+        "parentId": null
+      },
+      {
+        "id": "port",
+        "name": "Port",
+        "parentId": "root"
+      },
+      {
+        "id": "sea",
+        "name": "Sea",
+        "parentId": "root"
+      },
+      {
+        "id": "dock",
+        "name": "Dock",
+        "parentId": "port"
+      },
+      {
+        "id": "tower",
+        "name": "Tower",
+        "parentId": "port"
+      },
+      {
+        "id": "boat",
+        "name": "Patrol boat",
+        "parentId": "sea"
+      }
+    ],
+    "intervals": [
+      {
+        "id": "t01",
+        "name": "Standby",
+        "start": 0,
+        "end": 1
+      },
+      {
+        "id": "t02",
+        "name": "Departure",
+        "start": 1,
+        "end": 2
+      },
+      {
+        "id": "t03",
+        "name": "Fog",
+        "start": 2,
+        "end": 3
+      },
+      {
+        "id": "t04",
+        "name": "Search",
+        "start": 3,
+        "end": 4
+      },
+      {
+        "id": "t05",
+        "name": "Beacon",
+        "start": 4,
+        "end": 5
+      },
+      {
+        "id": "t06",
+        "name": "Return",
+        "start": 5,
+        "end": 6
+      }
+    ],
+    "sessions": [
+      {
+        "id": "t01-dock",
+        "start": 0,
+        "end": 1,
+        "locationId": "dock",
+        "actorIds": [
+          "qing",
+          "man",
+          "zhou"
+        ]
+      },
+      {
+        "id": "t01-tower",
+        "start": 0,
+        "end": 1,
+        "locationId": "tower",
+        "actorIds": [
+          "lan",
+          "qiao"
+        ]
+      },
+      {
+        "id": "t02-dock",
+        "start": 1,
+        "end": 2,
+        "locationId": "dock",
+        "actorIds": [
+          "qing",
+          "man"
+        ]
+      },
+      {
+        "id": "t02-tower",
+        "start": 1,
+        "end": 2,
+        "locationId": "tower",
+        "actorIds": [
+          "lan",
+          "qiao"
+        ]
+      },
+      {
+        "id": "t02-boat",
+        "start": 1,
+        "end": 2,
+        "locationId": "boat",
+        "actorIds": [
+          "zhou"
+        ]
+      },
+      {
+        "id": "t03-dock",
+        "start": 2,
+        "end": 3,
+        "locationId": "dock",
+        "actorIds": [
+          "qing"
+        ]
+      },
+      {
+        "id": "t03-tower",
+        "start": 2,
+        "end": 3,
+        "locationId": "tower",
+        "actorIds": [
+          "lan",
+          "qiao"
+        ]
+      },
+      {
+        "id": "t03-boat",
+        "start": 2,
+        "end": 3,
+        "locationId": "boat",
+        "actorIds": [
+          "man",
+          "zhou"
+        ]
+      },
+      {
+        "id": "t04-dock",
+        "start": 3,
+        "end": 4,
+        "locationId": "dock",
+        "actorIds": [
+          "qing"
+        ]
+      },
+      {
+        "id": "t04-tower",
+        "start": 3,
+        "end": 4,
+        "locationId": "tower",
+        "actorIds": [
+          "lan",
+          "qiao"
+        ]
+      },
+      {
+        "id": "t04-boat",
+        "start": 3,
+        "end": 4,
+        "locationId": "boat",
+        "actorIds": [
+          "man",
+          "zhou"
+        ]
+      },
+      {
+        "id": "t05-dock",
+        "start": 4,
+        "end": 5,
+        "locationId": "dock",
+        "actorIds": [
+          "qing",
+          "lan",
+          "qiao"
+        ]
+      },
+      {
+        "id": "t05-boat",
+        "start": 4,
+        "end": 5,
+        "locationId": "boat",
+        "actorIds": [
+          "man",
+          "zhou"
+        ]
+      },
+      {
+        "id": "t06-dock",
+        "start": 5,
+        "end": 6,
+        "locationId": "dock",
+        "actorIds": [
+          "qing",
+          "lan",
+          "qiao",
+          "man",
+          "zhou"
+        ]
+      }
+    ]
+  },
+  "settings": {
+    "locationChildOrder": {
+      "root": [
+        "port",
+        "sea"
+      ],
+      "port": [
+        "dock",
+        "tower"
+      ],
+      "sea": [
+        "boat"
+      ]
+    },
+    "baseLineWidth": 4,
+    "innerGapFactor": 3,
+    "outerGapMinFactor": 9
+  },
+  "edits": [
+    {
+      "id": "e1",
+      "type": "scaleGap",
+      "start": 2,
+      "end": 4,
+      "upperLocationId": "tower",
+      "lowerLocationId": "boat",
+      "factor": 3,
+      "freezeOutside": true
+    },
+    {
+      "id": "e2",
+      "type": "label",
+      "text": "Radio restored",
+      "anchor": {
+        "type": "gap",
+        "time": 3,
+        "upperLocationId": "tower",
+        "lowerLocationId": "boat",
+        "fraction": 0.5
+      },
+      "size": 12,
+      "angle": 0,
+      "color": "#334952"
+    },
+    {
+      "id": "e3",
+      "type": "twine",
+      "actorIds": [
+        "man",
+        "zhou"
+      ],
+      "start": 3.15,
+      "end": 3.85
+    }
+  ],
+  "checks": [
+    {
+      "after": 0,
+      "expected": "Zhou is at the dock in intervals 01 and 06 and on the patrol boat in intervals 02–05. Man joins Zhou on the boat in intervals 03–05."
+    },
+    {
+      "after": 1,
+      "expected": "The gap between the tower and the patrol boat triples during [2, 4). All other intervals keep their original coordinates."
+    },
+    {
+      "after": 2,
+      "expected": "The Radio silence label appears in the new gap. All layout coordinates remain unchanged."
+    },
+    {
+      "after": 3,
+      "expected": "Only Man and Zhou intertwine, and only in the selected part of interval 04. The base coordinates and groups stay the same. Undo restores step 2."
+    }
+  ]
+}

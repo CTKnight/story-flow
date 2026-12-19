@@ -1,0 +1,103 @@
+{
+  "title": "Three frames",
+  "story": {
+    "actors": [
+      {
+        "id": "a",
+        "name": "a",
+        "color": "#009688"
+      },
+      {
+        "id": "b",
+        "name": "b",
+        "color": "#425987"
+      },
+      {
+        "id": "c",
+        "name": "c",
+        "color": "#bf7309"
+      }
+    ],
+    "locations": [
+      {
+        "id": "root",
+        "name": "R",
+        "parentId": null
+      },
+      {
+        "id": "room",
+        "name": "Room",
+        "parentId": "root"
+      }
+    ],
+    "sessions": [
+      {
+        "id": "e0",
+        "start": 0,
+        "end": 1,
+        "locationId": "room",
+        "actorIds": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      {
+        "id": "e1",
+        "start": 1,
+        "end": 2,
+        "locationId": "room",
+        "actorIds": [
+          "a",
+          "b",
+          "c"
+        ]
+      },
+      {
+        "id": "e2",
+        "start": 2,
+        "end": 3,
+        "locationId": "room",
+        "actorIds": [
+          "a",
+          "b",
+          "c"
+        ]
+      }
+    ],
+    "intervals": [
+      {
+        "id": "0",
+        "start": 0,
+        "end": 1,
+        "name": "Interval 0"
+      },
+      {
+        "id": "1",
+        "start": 1,
+        "end": 2,
+        "name": "Interval 1"
+      },
+      {
+        "id": "2",
+        "start": 2,
+        "end": 3,
+        "name": "Interval 2"
+      }
+    ]
+  },
+  "version": 1,
+  "settings": {},
+  "edits": [
+    {
+      "type": "twine",
+      "actorIds": [
+        "a",
+        "b"
+      ],
+      "start": 1.2600000088463026,
+      "end": 1.8299999231629922,
+      "id": "e32961864712502447677"
+    }
+  ]
+}

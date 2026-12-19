@@ -1,0 +1,30 @@
+{
+  "name": "storyline-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "test": "vitest run",
+    "start": "python3 -m uvicorn backend.app:app --host 0.0.0.0 --port 3000"
+  },
+  "dependencies": {
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "lucide-react": "^0.539.0",
+    "zustand": "^5.0.7",
+    "d3-scale": "^4.0.2",
+    "idb-keyval": "^6.2.2"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.2",
+    "vite": "^7.1.1",
+    "@vitejs/plugin-react": "^5.0.0",
+    "@types/react": "^19.1.9",
+    "@types/react-dom": "^19.1.7",
+    "@types/d3-scale": "^4.0.9",
+    "vitest": "^3.2.4",
+    "prettier": "^3.6.2"
+  }
+}

@@ -1,0 +1,159 @@
+.tool-options {
+  background: white;
+  padding: 18px;
+  font-size: 13px;
+  color: #1e293b;
+  line-height: 1.55;
+  box-sizing: border-box;
+  min-width: 0;
+}
+.tool-options h3 {
+  margin: 0 0 10px;
+  font-size: 14px;
+  font-weight: 650;
+}
+.tool-options p {
+  margin: 0;
+  color: #697685;
+  font-size: 12px;
+  overflow-wrap: anywhere;
+}
+.tool-options p[role] {
+  color: #a34c24;
+}
+.tool-options .to-hint {
+  display: flex;
+  align-items: flex-start;
+  gap: 6px;
+  padding: 0 0 15px;
+  border-bottom: 1px solid #e2e7eb;
+  margin-bottom: 15px;
+}
+.tool-options .to-hint svg {
+  color: #087d70;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+.tool-options form,
+.tool-options label {
+  display: grid;
+  gap: 13px;
+  min-width: 0;
+  margin: 0;
+}
+.tool-options label {
+  gap: 5px;
+  font-size: 12px;
+  color: #536274;
+}
+.tool-options :is(select, input:not([hidden], [type='color']), button, .to-color) {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+  font: inherit;
+  font-size: 13px;
+  color: #1e293b;
+  background: white;
+  border: 1px solid #e2e7eb;
+  border-radius: 6px;
+  height: 34px;
+  padding: 0 9px;
+  transition:
+    background 0.15s,
+    border-color 0.15s;
+}
+.tool-options :is(select, input, button):focus-visible {
+  outline: 2px solid #087d7040;
+  outline-offset: 1px;
+  border-color: #087d70;
+}
+.tool-options .to-select {
+  position: relative;
+  min-width: 0;
+}
+.tool-options .to-select select {
+  appearance: none;
+  padding-right: 26px;
+  text-overflow: ellipsis;
+  cursor: pointer;
+}
+.tool-options .to-select svg {
+  position: absolute;
+  right: 8px;
+  top: 10px;
+  pointer-events: none;
+  color: #697685;
+}
+.tool-options .to-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 9px;
+}
+.tool-options .to-range {
+  display: grid;
+  min-width: 0;
+  gap: 9px;
+}
+.tool-options .to-actions {
+  display: flex;
+  gap: 8px;
+}
+.tool-options button,
+.tool-options .to-color {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  cursor: pointer;
+}
+.tool-options button {
+  white-space: normal;
+  min-height: 34px;
+  height: auto;
+  padding-block: 5px;
+}
+.tool-options button:not(:disabled):hover {
+  background: #f6f8f9;
+  border-color: #cbd4da;
+}
+.tool-options button.to-primary {
+  color: white;
+  background: #087d70;
+  border-color: #087d70;
+  font-weight: 550;
+}
+.tool-options button.to-primary:not(:disabled):hover {
+  background: #06685d;
+  border-color: #06685d;
+}
+.tool-options button:disabled {
+  cursor: default;
+  opacity: 0.5;
+}
+.tool-options .to-actions button[type='button'] {
+  width: 34px;
+  color: #b64042;
+  flex-shrink: 0;
+}
+.tool-options .to-color {
+  justify-content: flex-start;
+  font-size: 12px;
+}
+.tool-options input[type='color'] {
+  background: none;
+  border: 0;
+  width: 22px;
+  height: 26px;
+  padding: 0;
+  cursor: pointer;
+}
+.tool-options input[type='color']::-webkit-color-swatch {
+  border: 0;
+  border-radius: 3px;
+}
+.tool-options .to-image img {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}

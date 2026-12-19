@@ -1,0 +1,2561 @@
+{
+  "title": "Jurassic Park",
+  "version": 1,
+  "format": "storyline-design-example",
+  "source": "Independent reconstruction of the 1993 film based on StoryFlow Fig. 11 and iStoryline Fig. 1 and §5. Times denote narrative positions. The scene data and timing are estimates.",
+  "story": {
+    "actors": [
+      {
+        "id": "trex",
+        "name": "T. rex",
+        "shortName": "T-REX",
+        "color": "#E03032"
+      },
+      {
+        "id": "raptor1",
+        "name": "Raptor 1",
+        "shortName": "RAPTOR 1",
+        "color": "#E03032",
+        "endMark": "solid"
+      },
+      {
+        "id": "raptor2",
+        "name": "Raptor 2",
+        "shortName": "RAPTOR 2",
+        "color": "#E03032",
+        "endMark": "open"
+      },
+      {
+        "id": "raptor3",
+        "name": "Raptor 3",
+        "shortName": "RAPTOR 3",
+        "color": "#E03032",
+        "endMark": "solid",
+        "interruption": {
+          "start": 704,
+          "end": 828
+        }
+      },
+      {
+        "id": "malcolm",
+        "name": "Ian Malcolm",
+        "shortName": "MALCOLM",
+        "color": "#22272B",
+        "injuryAt": 406
+      },
+      {
+        "id": "grant",
+        "name": "Alan Grant",
+        "shortName": "GRANT",
+        "color": "#22272B"
+      },
+      {
+        "id": "sattler",
+        "name": "Ellie Sattler",
+        "shortName": "SATTLER",
+        "color": "#22272B"
+      },
+      {
+        "id": "gennaro",
+        "name": "Donald Gennaro",
+        "shortName": "GENNARO",
+        "color": "#22272B",
+        "endMark": "solid"
+      },
+      {
+        "id": "hammond",
+        "name": "John Hammond",
+        "shortName": "HAMMOND",
+        "color": "#22272B"
+      },
+      {
+        "id": "muldoon",
+        "name": "Robert Muldoon",
+        "shortName": "MULDOON",
+        "color": "#22272B",
+        "endMark": "solid"
+      },
+      {
+        "id": "arnold",
+        "name": "Ray Arnold",
+        "shortName": "ARNOLD",
+        "color": "#22272B",
+        "endMark": "solid"
+      },
+      {
+        "id": "nedry",
+        "name": "Dennis Nedry",
+        "shortName": "NEDRY",
+        "color": "#22272B",
+        "endMark": "solid"
+      },
+      {
+        "id": "kids",
+        "name": "Lex and Tim",
+        "shortName": "KIDS",
+        "color": "#22272B"
+      },
+      {
+        "id": "dilophosaurus",
+        "name": "Dilophosaurus",
+        "shortName": "DILOPHOSAURUS",
+        "color": "#E03032"
+      }
+    ],
+    "locations": [
+      {
+        "id": "island",
+        "name": "Isla Nublar",
+        "parentId": null
+      }
+    ],
+    "intervals": [
+      {
+        "id": "t01",
+        "name": "Field research",
+        "start": 0,
+        "end": 38,
+        "chapter": "Invitation"
+      },
+      {
+        "id": "t02",
+        "name": "Gennaro arrives",
+        "start": 38,
+        "end": 64
+      },
+      {
+        "id": "t03",
+        "name": "Hammond invites the scientists",
+        "start": 64,
+        "end": 95
+      },
+      {
+        "id": "t04",
+        "name": "The children arrive",
+        "start": 95,
+        "end": 145,
+        "chapter": "Arrival"
+      },
+      {
+        "id": "t05",
+        "name": "Landing on Isla Nublar",
+        "start": 145,
+        "end": 185
+      },
+      {
+        "id": "t06",
+        "name": "Lab tour",
+        "start": 185,
+        "end": 220
+      },
+      {
+        "id": "t07",
+        "name": "Meeting at the visitor center",
+        "start": 220,
+        "end": 245,
+        "chapter": "Tour"
+      },
+      {
+        "id": "t08",
+        "name": "Park tour",
+        "start": 245,
+        "end": 282
+      },
+      {
+        "id": "t09",
+        "name": "Nedry shuts down security",
+        "start": 282,
+        "end": 325
+      },
+      {
+        "id": "t10",
+        "name": "Examining the Triceratops",
+        "start": 325,
+        "end": 363
+      },
+      {
+        "id": "t11",
+        "name": "The fence fails",
+        "start": 363,
+        "end": 386,
+        "chapter": "Attack"
+      },
+      {
+        "id": "t12",
+        "name": "T. rex attacks the cars",
+        "start": 386,
+        "end": 423
+      },
+      {
+        "id": "t13",
+        "name": "Grant rescues the children",
+        "start": 423,
+        "end": 457
+      },
+      {
+        "id": "t14",
+        "name": "The rescue team arrives",
+        "start": 457,
+        "end": 478
+      },
+      {
+        "id": "t15",
+        "name": "T. rex chases the Jeep",
+        "start": 478,
+        "end": 506
+      },
+      {
+        "id": "t16",
+        "name": "Out of danger",
+        "start": 506,
+        "end": 531,
+        "chapter": "Escape"
+      },
+      {
+        "id": "t17",
+        "name": "Gallimimus herd",
+        "start": 531,
+        "end": 563
+      },
+      {
+        "id": "t18",
+        "name": "System reboot",
+        "start": 563,
+        "end": 590
+      },
+      {
+        "id": "t19",
+        "name": "Heading to the maintenance shed",
+        "start": 590,
+        "end": 633,
+        "chapter": "Reboot"
+      },
+      {
+        "id": "t20",
+        "name": "Crossing the electric fence",
+        "start": 633,
+        "end": 662
+      },
+      {
+        "id": "t21",
+        "name": "Arnold is killed",
+        "start": 662,
+        "end": 680
+      },
+      {
+        "id": "t22",
+        "name": "Muldoon is ambushed",
+        "start": 680,
+        "end": 704
+      },
+      {
+        "id": "t23",
+        "name": "Locking the shed",
+        "start": 704,
+        "end": 738
+      },
+      {
+        "id": "t24",
+        "name": "Kitchen chase",
+        "start": 738,
+        "end": 772,
+        "chapter": "Kitchen"
+      },
+      {
+        "id": "t25",
+        "name": "A raptor is trapped in the freezer",
+        "start": 772,
+        "end": 797
+      },
+      {
+        "id": "t26",
+        "name": "Leaving the kitchen",
+        "start": 797,
+        "end": 828
+      },
+      {
+        "id": "t27",
+        "name": "The third raptor escapes",
+        "start": 828,
+        "end": 860
+      },
+      {
+        "id": "t28",
+        "name": "Surrounded by raptors",
+        "start": 860,
+        "end": 895,
+        "chapter": "Lobby"
+      },
+      {
+        "id": "t29",
+        "name": "Retreat to the lobby",
+        "start": 895,
+        "end": 920
+      },
+      {
+        "id": "t30",
+        "name": "T. rex intervenes",
+        "start": 920,
+        "end": 941
+      },
+      {
+        "id": "t31",
+        "name": "The raptors are killed",
+        "start": 941,
+        "end": 960
+      },
+      {
+        "id": "t32",
+        "name": "Helicopter evacuation",
+        "start": 960,
+        "end": 1000,
+        "chapter": "Exit"
+      }
+    ],
+    "sessions": [
+      {
+        "id": "t01-trex",
+        "name": "Field research",
+        "locationId": "island",
+        "actorIds": [
+          "trex"
+        ],
+        "start": 0,
+        "end": 38
+      },
+      {
+        "id": "t01-malcolm",
+        "name": "Field research",
+        "locationId": "island",
+        "actorIds": [
+          "malcolm"
+        ],
+        "start": 0,
+        "end": 38
+      },
+      {
+        "id": "t01-grant",
+        "name": "Field research",
+        "locationId": "island",
+        "actorIds": [
+          "grant",
+          "sattler"
+        ],
+        "start": 0,
+        "end": 38
+      },
+      {
+        "id": "t01-gennaro",
+        "name": "Field research",
+        "locationId": "island",
+        "actorIds": [
+          "gennaro",
+          "hammond"
+        ],
+        "start": 0,
+        "end": 38
+      },
+      {
+        "id": "t01-muldoon",
+        "name": "Field research",
+        "locationId": "island",
+        "actorIds": [
+          "muldoon",
+          "arnold",
+          "nedry"
+        ],
+        "start": 0,
+        "end": 38
+      },
+      {
+        "id": "t01-raptor1",
+        "name": "Field research",
+        "locationId": "island",
+        "actorIds": [
+          "raptor1",
+          "raptor2",
+          "raptor3"
+        ],
+        "start": 0,
+        "end": 38
+      },
+      {
+        "id": "t02-trex",
+        "name": "Gennaro arrives",
+        "locationId": "island",
+        "actorIds": [
+          "trex"
+        ],
+        "start": 38,
+        "end": 64
+      },
+      {
+        "id": "t02-malcolm",
+        "name": "Gennaro arrives",
+        "locationId": "island",
+        "actorIds": [
+          "malcolm",
+          "gennaro"
+        ],
+        "start": 38,
+        "end": 64
+      },
+      {
+        "id": "t02-grant",
+        "name": "Gennaro arrives",
+        "locationId": "island",
+        "actorIds": [
+          "grant",
+          "sattler"
+        ],
+        "start": 38,
+        "end": 64
+      },
+      {
+        "id": "t02-hammond",
+        "name": "Gennaro arrives",
+        "locationId": "island",
+        "actorIds": [
+          "hammond"
+        ],
+        "start": 38,
+        "end": 64
+      },
+      {
+        "id": "t02-muldoon",
+        "name": "Gennaro arrives",
+        "locationId": "island",
+        "actorIds": [
+          "muldoon",
+          "arnold",
+          "nedry"
+        ],
+        "start": 38,
+        "end": 64
+      },
+      {
+        "id": "t02-raptor1",
+        "name": "Gennaro arrives",
+        "locationId": "island",
+        "actorIds": [
+          "raptor1",
+          "raptor2",
+          "raptor3"
+        ],
+        "start": 38,
+        "end": 64
+      },
+      {
+        "id": "t03-trex",
+        "name": "Hammond invites the scientists",
+        "locationId": "island",
+        "actorIds": [
+          "trex"
+        ],
+        "start": 64,
+        "end": 95
+      },
+      {
+        "id": "t03-malcolm",
+        "name": "Hammond invites the scientists",
+        "locationId": "island",
+        "actorIds": [
+          "malcolm",
+          "gennaro"
+        ],
+        "start": 64,
+        "end": 95
+      },
+      {
+        "id": "t03-grant",
+        "name": "Hammond invites the scientists",
+        "locationId": "island",
+        "actorIds": [
+          "grant",
+          "sattler",
+          "hammond"
+        ],
+        "start": 64,
+        "end": 95
+      },
+      {
+        "id": "t03-muldoon",
+        "name": "Hammond invites the scientists",
+        "locationId": "island",
+        "actorIds": [
+          "muldoon",
+          "arnold",
+          "nedry"
+        ],
+        "start": 64,
+        "end": 95
+      },
+      {
+        "id": "t03-raptor1",
+        "name": "Hammond invites the scientists",
+        "locationId": "island",
+        "actorIds": [
+          "raptor1",
+          "raptor2",
+          "raptor3"
+        ],
+        "start": 64,
+        "end": 95
+      },
+      {
+        "id": "t04-trex",
+        "name": "The children arrive",
+        "locationId": "island",
+        "actorIds": [
+          "trex"
+        ],
+        "start": 95,
+        "end": 145
+      },
+      {
+        "id": "t04-malcolm",
+        "name": "The children arrive",
+        "locationId": "island",
+        "actorIds": [
+          "malcolm",
+          "gennaro"
+        ],
+        "start": 95,
+        "end": 145
+      },
+      {
+        "id": "t04-grant",
+        "name": "The children arrive",
+        "locationId": "island",
+        "actorIds": [
+          "grant",
+          "sattler",
+          "hammond"
+        ],
+        "start": 95,
+        "end": 145
+      },
+      {
+        "id": "t04-kids",
+        "name": "The children arrive",
+        "locationId": "island",
+        "actorIds": [
+          "kids"
+        ],
+        "start": 95,
+        "end": 145
+      },
+      {
+        "id": "t04-muldoon",
+        "name": "The children arrive",
+        "locationId": "island",
+        "actorIds": [
+          "muldoon",
+          "arnold",
+          "nedry"
+        ],
+        "start": 95,
+        "end": 145
+      },
+      {
+        "id": "t04-raptor1",
+        "name": "The children arrive",
+        "locationId": "island",
+        "actorIds": [
+          "raptor1",
+          "raptor2",
+          "raptor3"
+        ],
+        "start": 95,
+        "end": 145
+      },
+      {
+        "id": "t05-trex",
+        "name": "Landing on Isla Nublar",
+        "locationId": "island",
+        "actorIds": [
+          "trex"
+        ],
+        "start": 145,
+        "end": 185
+      },
+      {
+        "id": "t05-malcolm",
+        "name": "Landing on Isla Nublar",
+        "locationId": "island",
+        "actorIds": [
+          "malcolm",
+          "gennaro",
+          "grant",
+          "sattler",
+          "hammond"
+        ],
+        "start": 145,
+        "end": 185
+      },
+      {
+        "id": "t05-kids",
+        "name": "Landing on Isla Nublar",
+        "locationId": "island",
+        "actorIds": [
+          "kids"
+        ],
+        "start": 145,
+        "end": 185
+      },
+      {
+        "id": "t05-muldoon",
+        "name": "Landing on Isla Nublar",
+        "locationId": "island",
+        "actorIds": [
+          "muldoon",
+          "arnold",
+          "nedry"
+        ],
+        "start": 145,
+        "end": 185
+      },
+      {
+        "id": "t05-raptor1",
+        "name": "Landing on Isla Nublar",
+        "locationId": "island",
+        "actorIds": [
+          "raptor1",
+          "raptor2",
+          "raptor3"
+        ],
+        "start": 145,
+        "end": 185
+      },
+      {
+        "id": "t06-trex",
+        "name": "Lab tour",
+        "locationId": "island",
+        "actorIds": [
+          "trex"
+        ],
+        "start": 185,
+        "end": 220
+      },
+      {
+        "id": "t06-malcolm",
+        "name": "Lab tour",
+        "locationId": "island",
+        "actorIds": [
+          "malcolm",
+          "gennaro",
+          "grant",
+          "sattler",
+          "hammond"
+        ],
+        "start": 185,
+        "end": 220
+      },
+      {
+        "id": "t06-kids",
+        "name": "Lab tour",
+        "locationId": "island",
+        "actorIds": [
+          "kids"
+        ],
+        "start": 185,
+        "end": 220
+      },
+      {
+        "id": "t06-muldoon",
+        "name": "Lab tour",
+        "locationId": "island",
+        "actorIds": [
+          "muldoon",
+          "arnold",
+          "nedry"
+        ],
+        "start": 185,
+        "end": 220
+      },
+      {
+        "id": "t06-raptor1",
+        "name": "Lab tour",
+        "locationId": "island",
+        "actorIds": [
+          "raptor1",
+          "raptor2",
+          "raptor3"
+        ],
+        "start": 185,
+        "end": 220
+      },
+      {
+        "id": "t07-trex",
+        "name": "Meeting at the visitor center",
+        "locationId": "island",
+        "actorIds": [
+          "trex"
+        ],
+        "start": 220,
+        "end": 245
+      },
+      {
+        "id": "t07-malcolm",
+        "name": "Meeting at the visitor center",
+        "locationId": "island",
+        "actorIds": [
+          "malcolm",
+          "gennaro",
+          "grant",
+          "sattler",
+          "hammond"
+        ],
+        "start": 220,
+        "end": 245
+      },
+      {
+        "id": "t07-kids",
+        "name": "Meeting at the visitor center",
+        "locationId": "island",
+        "actorIds": [
+          "kids",
+          "muldoon"
+        ],
+        "start": 220,
+        "end": 245
+      },
+      {
+        "id": "t07-arnold",
+        "name": "Meeting at the visitor center",
+        "locationId": "island",
+        "actorIds": [
+          "arnold",
+          "nedry"
+        ],
+        "start": 220,
+        "end": 245
+      },
+      {
+        "id": "t07-raptor1",
+        "name": "Meeting at the visitor center",
+        "locationId": "island",
+        "actorIds": [
+          "raptor1",
+          "raptor2",
+          "raptor3"
+        ],
+        "start": 220,
+        "end": 245
+      },
+      {
+        "id": "t08-trex",
+        "name": "Park tour",
+        "locationId": "island",
+        "actorIds": [
+          "trex"
+        ],
+        "start": 245,
+        "end": 282
+      },
+      {
+        "id": "t08-malcolm",
+        "name": "Park tour",
+        "locationId": "island",
+        "actorIds": [
+          "malcolm",
+          "gennaro",
+          "grant",
+          "sattler",
+          "kids"
+        ],
+        "start": 245,
+        "end": 282
+      },
+      {
+        "id": "t08-hammond",
+        "name": "Park tour",
+        "locationId": "island",
+        "actorIds": [
+          "hammond"
+        ],
+        "start": 245,
+        "end": 282
+      },
+      {
+        "id": "t08-muldoon",
+        "name": "Park tour",
+        "locationId": "island",
+        "actorIds": [
+          "muldoon"
+        ],
+        "start": 245,
+        "end": 282
+      },
+      {
+        "id": "t08-arnold",
+        "name": "Park tour",
+        "locationId": "island",
+        "actorIds": [
+          "arnold",
+          "nedry"
+        ],
+        "start": 245,
+        "end": 282
+      },
+      {
+        "id": "t08-raptor1",
+        "name": "Park tour",
+        "locationId": "island",
+        "actorIds": [
+          "raptor1",
+          "raptor2",
+          "raptor3"
+        ],
+        "start": 245,
+        "end": 282
+      },
+      {
+        "id": "t09-trex",
+        "name": "Nedry shuts down security",
+        "locationId": "island",
+        "actorIds": [
+          "trex"
+        ],
+        "start": 282,
+        "end": 325
+      },
+      {
+        "id": "t09-malcolm",
+        "name": "Nedry shuts down security",
+        "locationId": "island",
+        "actorIds": [
+          "malcolm",
+          "gennaro",
+          "grant",
+          "sattler",
+          "kids"
+        ],
+        "start": 282,
+        "end": 325
+      },
+      {
+        "id": "t09-hammond",
+        "name": "Nedry shuts down security",
+        "locationId": "island",
+        "actorIds": [
+          "hammond",
+          "muldoon"
+        ],
+        "start": 282,
+        "end": 325
+      },
+      {
+        "id": "t09-arnold",
+        "name": "Nedry shuts down security",
+        "locationId": "island",
+        "actorIds": [
+          "arnold"
+        ],
+        "start": 282,
+        "end": 325
+      },
+      {
+        "id": "t09-nedry",
+        "name": "Nedry shuts down security",
+        "locationId": "island",
+        "actorIds": [
+          "nedry"
+        ],
+        "start": 282,
+        "end": 325
+      },
+      {
+        "id": "t09-raptor1",
+        "name": "Nedry shuts down security",
+        "locationId": "island",
+        "actorIds": [
+          "raptor1",
+          "raptor2",
+          "raptor3"
+        ],
+        "start": 282,
+        "end": 325
+      },
+      {
+        "id": "t10-trex",
+        "name": "Examining the Triceratops",
+        "locationId": "island",
+        "actorIds": [
+          "trex"
+        ],
+        "start": 325,
+        "end": 363
+      },
+      {
+        "id": "t10-malcolm",
+        "name": "Examining the Triceratops",
+        "locationId": "island",
+        "actorIds": [
+          "malcolm",
+          "gennaro",
+          "grant",
+          "kids"
+        ],
+        "start": 325,
+        "end": 363
+      },
+      {
+        "id": "t10-sattler",
+        "name": "Examining the Triceratops",
+        "locationId": "island",
+        "actorIds": [
+          "sattler"
+        ],
+        "start": 325,
+        "end": 363
+      },
+      {
+        "id": "t10-hammond",
+        "name": "Examining the Triceratops",
+        "locationId": "island",
+        "actorIds": [
+          "hammond",
+          "muldoon"
+        ],
+        "start": 325,
+        "end": 363
+      },
+      {
+        "id": "t10-arnold",
+        "name": "Examining the Triceratops",
+        "locationId": "island",
+        "actorIds": [
+          "arnold"
+        ],
+        "start": 325,
+        "end": 363
+      },
+      {
+        "id": "t10-nedry",
+        "name": "Examining the Triceratops",
+        "locationId": "island",
+        "actorIds": [
+          "nedry"
+        ],
+        "start": 325,
+        "end": 363
+      },
+      {
+        "id": "t10-raptor1",
+        "name": "Examining the Triceratops",
+        "locationId": "island",
+        "actorIds": [
+          "raptor1",
+          "raptor2",
+          "raptor3"
+        ],
+        "start": 325,
+        "end": 363
+      },
+      {
+        "id": "t11-trex",
+        "name": "The fence fails",
+        "locationId": "island",
+        "actorIds": [
+          "trex"
+        ],
+        "start": 363,
+        "end": 386
+      },
+      {
+        "id": "t11-malcolm",
+        "name": "The fence fails",
+        "locationId": "island",
+        "actorIds": [
+          "malcolm",
+          "gennaro",
+          "grant",
+          "kids"
+        ],
+        "start": 363,
+        "end": 386
+      },
+      {
+        "id": "t11-sattler",
+        "name": "The fence fails",
+        "locationId": "island",
+        "actorIds": [
+          "sattler"
+        ],
+        "start": 363,
+        "end": 386
+      },
+      {
+        "id": "t11-hammond",
+        "name": "The fence fails",
+        "locationId": "island",
+        "actorIds": [
+          "hammond",
+          "muldoon"
+        ],
+        "start": 363,
+        "end": 386
+      },
+      {
+        "id": "t11-arnold",
+        "name": "The fence fails",
+        "locationId": "island",
+        "actorIds": [
+          "arnold"
+        ],
+        "start": 363,
+        "end": 386
+      },
+      {
+        "id": "t11-nedry",
+        "name": "The fence fails",
+        "locationId": "island",
+        "actorIds": [
+          "nedry"
+        ],
+        "start": 363,
+        "end": 386
+      },
+      {
+        "id": "t11-raptor1",
+        "name": "The fence fails",
+        "locationId": "island",
+        "actorIds": [
+          "raptor1",
+          "raptor2",
+          "raptor3"
+        ],
+        "start": 363,
+        "end": 386
+      },
+      {
+        "id": "t12-trex",
+        "name": "T. rex attacks the cars",
+        "locationId": "island",
+        "actorIds": [
+          "trex",
+          "malcolm",
+          "gennaro",
+          "grant",
+          "kids"
+        ],
+        "start": 386,
+        "end": 423
+      },
+      {
+        "id": "t12-sattler",
+        "name": "T. rex attacks the cars",
+        "locationId": "island",
+        "actorIds": [
+          "sattler"
+        ],
+        "start": 386,
+        "end": 423
+      },
+      {
+        "id": "t12-hammond",
+        "name": "T. rex attacks the cars",
+        "locationId": "island",
+        "actorIds": [
+          "hammond",
+          "muldoon"
+        ],
+        "start": 386,
+        "end": 423
+      },
+      {
+        "id": "t12-arnold",
+        "name": "T. rex attacks the cars",
+        "locationId": "island",
+        "actorIds": [
+          "arnold"
+        ],
+        "start": 386,
+        "end": 423
+      },
+      {
+        "id": "t12-nedry",
+        "name": "T. rex attacks the cars",
+        "locationId": "island",
+        "actorIds": [
+          "nedry"
+        ],
+        "start": 386,
+        "end": 423
+      },
+      {
+        "id": "t12-raptor1",
+        "name": "T. rex attacks the cars",
+        "locationId": "island",
+        "actorIds": [
+          "raptor1",
+          "raptor2",
+          "raptor3"
+        ],
+        "start": 386,
+        "end": 423
+      },
+      {
+        "id": "t13-trex",
+        "name": "Grant rescues the children",
+        "locationId": "island",
+        "actorIds": [
+          "trex"
+        ],
+        "start": 423,
+        "end": 457
+      },
+      {
+        "id": "t13-malcolm",
+        "name": "Grant rescues the children",
+        "locationId": "island",
+        "actorIds": [
+          "malcolm"
+        ],
+        "start": 423,
+        "end": 457
+      },
+      {
+        "id": "t13-grant",
+        "name": "Grant rescues the children",
+        "locationId": "island",
+        "actorIds": [
+          "grant",
+          "kids"
+        ],
+        "start": 423,
+        "end": 457
+      },
+      {
+        "id": "t13-sattler",
+        "name": "Grant rescues the children",
+        "locationId": "island",
+        "actorIds": [
+          "sattler",
+          "muldoon"
+        ],
+        "start": 423,
+        "end": 457
+      },
+      {
+        "id": "t13-hammond",
+        "name": "Grant rescues the children",
+        "locationId": "island",
+        "actorIds": [
+          "hammond",
+          "arnold"
+        ],
+        "start": 423,
+        "end": 457
+      },
+      {
+        "id": "t13-nedry",
+        "name": "Grant rescues the children",
+        "locationId": "island",
+        "actorIds": [
+          "nedry"
+        ],
+        "start": 423,
+        "end": 457
+      },
+      {
+        "id": "t13-raptor1",
+        "name": "Grant rescues the children",
+        "locationId": "island",
+        "actorIds": [
+          "raptor1",
+          "raptor2",
+          "raptor3"
+        ],
+        "start": 423,
+        "end": 457
+      },
+      {
+        "id": "t14-trex",
+        "name": "The rescue team arrives",
+        "locationId": "island",
+        "actorIds": [
+          "trex"
+        ],
+        "start": 457,
+        "end": 478
+      },
+      {
+        "id": "t14-malcolm",
+        "name": "The rescue team arrives",
+        "locationId": "island",
+        "actorIds": [
+          "malcolm",
+          "sattler",
+          "muldoon"
+        ],
+        "start": 457,
+        "end": 478
+      },
+      {
+        "id": "t14-grant",
+        "name": "The rescue team arrives",
+        "locationId": "island",
+        "actorIds": [
+          "grant",
+          "kids"
+        ],
+        "start": 457,
+        "end": 478
+      },
+      {
+        "id": "t14-hammond",
+        "name": "The rescue team arrives",
+        "locationId": "island",
+        "actorIds": [
+          "hammond",
+          "arnold"
+        ],
+        "start": 457,
+        "end": 478
+      },
+      {
+        "id": "t14-nedry",
+        "name": "The rescue team arrives",
+        "locationId": "island",
+        "actorIds": [
+          "nedry"
+        ],
+        "start": 457,
+        "end": 478
+      },
+      {
+        "id": "t14-raptor1",
+        "name": "The rescue team arrives",
+        "locationId": "island",
+        "actorIds": [
+          "raptor1",
+          "raptor2",
+          "raptor3"
+        ],
+        "start": 457,
+        "end": 478
+      },
+      {
+        "id": "t15-trex",
+        "name": "T. rex chases the Jeep",
+        "locationId": "island",
+        "actorIds": [
+          "trex",
+          "malcolm",
+          "sattler",
+          "muldoon"
+        ],
+        "start": 478,
+        "end": 506
+      },
+      {
+        "id": "t15-grant",
+        "name": "T. rex chases the Jeep",
+        "locationId": "island",
+        "actorIds": [
+          "grant",
+          "kids"
+        ],
+        "start": 478,
+        "end": 506
+      },
+      {
+        "id": "t15-hammond",
+        "name": "T. rex chases the Jeep",
+        "locationId": "island",
+        "actorIds": [
+          "hammond",
+          "arnold"
+        ],
+        "start": 478,
+        "end": 506
+      },
+      {
+        "id": "t15-dilophosaurus",
+        "name": "T. rex chases the Jeep",
+        "locationId": "island",
+        "actorIds": [
+          "dilophosaurus",
+          "nedry"
+        ],
+        "start": 478,
+        "end": 506
+      },
+      {
+        "id": "t15-raptor1",
+        "name": "T. rex chases the Jeep",
+        "locationId": "island",
+        "actorIds": [
+          "raptor1",
+          "raptor2",
+          "raptor3"
+        ],
+        "start": 478,
+        "end": 506
+      },
+      {
+        "id": "t16-trex",
+        "name": "Out of danger",
+        "locationId": "island",
+        "actorIds": [
+          "trex"
+        ],
+        "start": 506,
+        "end": 531
+      },
+      {
+        "id": "t16-malcolm",
+        "name": "Out of danger",
+        "locationId": "island",
+        "actorIds": [
+          "malcolm",
+          "sattler",
+          "muldoon"
+        ],
+        "start": 506,
+        "end": 531
+      },
+      {
+        "id": "t16-grant",
+        "name": "Out of danger",
+        "locationId": "island",
+        "actorIds": [
+          "grant",
+          "kids"
+        ],
+        "start": 506,
+        "end": 531
+      },
+      {
+        "id": "t16-hammond",
+        "name": "Out of danger",
+        "locationId": "island",
+        "actorIds": [
+          "hammond",
+          "arnold"
+        ],
+        "start": 506,
+        "end": 531
+      },
+      {
+        "id": "t16-raptor1",
+        "name": "Out of danger",
+        "locationId": "island",
+        "actorIds": [
+          "raptor1",
+          "raptor2",
+          "raptor3"
+        ],
+        "start": 506,
+        "end": 531
+      },
+      {
+        "id": "t17-trex",
+        "name": "Gallimimus herd",
+        "locationId": "island",
+        "actorIds": [
+          "trex",
+          "grant",
+          "kids"
+        ],
+        "start": 531,
+        "end": 563
+      },
+      {
+        "id": "t17-malcolm",
+        "name": "Gallimimus herd",
+        "locationId": "island",
+        "actorIds": [
+          "malcolm",
+          "sattler",
+          "muldoon"
+        ],
+        "start": 531,
+        "end": 563
+      },
+      {
+        "id": "t17-hammond",
+        "name": "Gallimimus herd",
+        "locationId": "island",
+        "actorIds": [
+          "hammond",
+          "arnold"
+        ],
+        "start": 531,
+        "end": 563
+      },
+      {
+        "id": "t17-raptor3",
+        "name": "Gallimimus herd",
+        "locationId": "island",
+        "actorIds": [
+          "raptor3"
+        ],
+        "start": 531,
+        "end": 563
+      },
+      {
+        "id": "t17-raptor1",
+        "name": "Gallimimus herd",
+        "locationId": "island",
+        "actorIds": [
+          "raptor1",
+          "raptor2"
+        ],
+        "start": 531,
+        "end": 563
+      },
+      {
+        "id": "t18-trex",
+        "name": "System reboot",
+        "locationId": "island",
+        "actorIds": [
+          "trex"
+        ],
+        "start": 563,
+        "end": 590
+      },
+      {
+        "id": "t18-malcolm",
+        "name": "System reboot",
+        "locationId": "island",
+        "actorIds": [
+          "malcolm",
+          "sattler",
+          "muldoon"
+        ],
+        "start": 563,
+        "end": 590
+      },
+      {
+        "id": "t18-grant",
+        "name": "System reboot",
+        "locationId": "island",
+        "actorIds": [
+          "grant",
+          "kids"
+        ],
+        "start": 563,
+        "end": 590
+      },
+      {
+        "id": "t18-hammond",
+        "name": "System reboot",
+        "locationId": "island",
+        "actorIds": [
+          "hammond",
+          "arnold"
+        ],
+        "start": 563,
+        "end": 590
+      },
+      {
+        "id": "t18-raptor3",
+        "name": "System reboot",
+        "locationId": "island",
+        "actorIds": [
+          "raptor3"
+        ],
+        "start": 563,
+        "end": 590
+      },
+      {
+        "id": "t18-raptor1",
+        "name": "System reboot",
+        "locationId": "island",
+        "actorIds": [
+          "raptor1",
+          "raptor2"
+        ],
+        "start": 563,
+        "end": 590
+      },
+      {
+        "id": "t19-trex",
+        "name": "Heading to the maintenance shed",
+        "locationId": "island",
+        "actorIds": [
+          "trex"
+        ],
+        "start": 590,
+        "end": 633
+      },
+      {
+        "id": "t19-malcolm",
+        "name": "Heading to the maintenance shed",
+        "locationId": "island",
+        "actorIds": [
+          "malcolm",
+          "sattler",
+          "muldoon"
+        ],
+        "start": 590,
+        "end": 633
+      },
+      {
+        "id": "t19-grant",
+        "name": "Heading to the maintenance shed",
+        "locationId": "island",
+        "actorIds": [
+          "grant",
+          "kids"
+        ],
+        "start": 590,
+        "end": 633
+      },
+      {
+        "id": "t19-hammond",
+        "name": "Heading to the maintenance shed",
+        "locationId": "island",
+        "actorIds": [
+          "hammond"
+        ],
+        "start": 590,
+        "end": 633
+      },
+      {
+        "id": "t19-raptor3",
+        "name": "Heading to the maintenance shed",
+        "locationId": "island",
+        "actorIds": [
+          "raptor3",
+          "arnold"
+        ],
+        "start": 590,
+        "end": 633
+      },
+      {
+        "id": "t19-raptor1",
+        "name": "Heading to the maintenance shed",
+        "locationId": "island",
+        "actorIds": [
+          "raptor1",
+          "raptor2"
+        ],
+        "start": 590,
+        "end": 633
+      },
+      {
+        "id": "t20-trex",
+        "name": "Crossing the electric fence",
+        "locationId": "island",
+        "actorIds": [
+          "trex"
+        ],
+        "start": 633,
+        "end": 662
+      },
+      {
+        "id": "t20-malcolm",
+        "name": "Crossing the electric fence",
+        "locationId": "island",
+        "actorIds": [
+          "malcolm",
+          "hammond"
+        ],
+        "start": 633,
+        "end": 662
+      },
+      {
+        "id": "t20-kids",
+        "name": "Crossing the electric fence",
+        "locationId": "island",
+        "actorIds": [
+          "kids",
+          "grant"
+        ],
+        "start": 633,
+        "end": 662
+      },
+      {
+        "id": "t20-sattler",
+        "name": "Crossing the electric fence",
+        "locationId": "island",
+        "actorIds": [
+          "sattler",
+          "muldoon"
+        ],
+        "start": 633,
+        "end": 662
+      },
+      {
+        "id": "t20-raptor3",
+        "name": "Crossing the electric fence",
+        "locationId": "island",
+        "actorIds": [
+          "raptor3",
+          "arnold"
+        ],
+        "start": 633,
+        "end": 662
+      },
+      {
+        "id": "t20-raptor1",
+        "name": "Crossing the electric fence",
+        "locationId": "island",
+        "actorIds": [
+          "raptor1",
+          "raptor2"
+        ],
+        "start": 633,
+        "end": 662
+      },
+      {
+        "id": "t21-trex",
+        "name": "Arnold is killed",
+        "locationId": "island",
+        "actorIds": [
+          "trex"
+        ],
+        "start": 662,
+        "end": 680
+      },
+      {
+        "id": "t21-malcolm",
+        "name": "Arnold is killed",
+        "locationId": "island",
+        "actorIds": [
+          "malcolm",
+          "hammond"
+        ],
+        "start": 662,
+        "end": 680
+      },
+      {
+        "id": "t21-kids",
+        "name": "Arnold is killed",
+        "locationId": "island",
+        "actorIds": [
+          "kids",
+          "grant"
+        ],
+        "start": 662,
+        "end": 680
+      },
+      {
+        "id": "t21-raptor3",
+        "name": "Arnold is killed",
+        "locationId": "island",
+        "actorIds": [
+          "raptor3",
+          "sattler"
+        ],
+        "start": 662,
+        "end": 680
+      },
+      {
+        "id": "t21-muldoon",
+        "name": "Arnold is killed",
+        "locationId": "island",
+        "actorIds": [
+          "muldoon"
+        ],
+        "start": 662,
+        "end": 680
+      },
+      {
+        "id": "t21-raptor1",
+        "name": "Arnold is killed",
+        "locationId": "island",
+        "actorIds": [
+          "raptor1",
+          "raptor2"
+        ],
+        "start": 662,
+        "end": 680
+      },
+      {
+        "id": "t22-trex",
+        "name": "Muldoon is ambushed",
+        "locationId": "island",
+        "actorIds": [
+          "trex"
+        ],
+        "start": 680,
+        "end": 704
+      },
+      {
+        "id": "t22-malcolm",
+        "name": "Muldoon is ambushed",
+        "locationId": "island",
+        "actorIds": [
+          "malcolm",
+          "hammond"
+        ],
+        "start": 680,
+        "end": 704
+      },
+      {
+        "id": "t22-kids",
+        "name": "Muldoon is ambushed",
+        "locationId": "island",
+        "actorIds": [
+          "kids",
+          "grant"
+        ],
+        "start": 680,
+        "end": 704
+      },
+      {
+        "id": "t22-raptor3",
+        "name": "Muldoon is ambushed",
+        "locationId": "island",
+        "actorIds": [
+          "raptor3",
+          "sattler"
+        ],
+        "start": 680,
+        "end": 704
+      },
+      {
+        "id": "t22-raptor1",
+        "name": "Muldoon is ambushed",
+        "locationId": "island",
+        "actorIds": [
+          "raptor1",
+          "raptor2",
+          "muldoon"
+        ],
+        "start": 680,
+        "end": 704
+      },
+      {
+        "id": "t23-trex",
+        "name": "Locking the shed",
+        "locationId": "island",
+        "actorIds": [
+          "trex"
+        ],
+        "start": 704,
+        "end": 738
+      },
+      {
+        "id": "t23-malcolm",
+        "name": "Locking the shed",
+        "locationId": "island",
+        "actorIds": [
+          "malcolm",
+          "hammond"
+        ],
+        "start": 704,
+        "end": 738
+      },
+      {
+        "id": "t23-grant",
+        "name": "Locking the shed",
+        "locationId": "island",
+        "actorIds": [
+          "grant"
+        ],
+        "start": 704,
+        "end": 738
+      },
+      {
+        "id": "t23-raptor3",
+        "name": "Locking the shed",
+        "locationId": "island",
+        "actorIds": [
+          "raptor3",
+          "sattler"
+        ],
+        "start": 704,
+        "end": 738
+      },
+      {
+        "id": "t23-kids",
+        "name": "Locking the shed",
+        "locationId": "island",
+        "actorIds": [
+          "kids"
+        ],
+        "start": 704,
+        "end": 738
+      },
+      {
+        "id": "t23-raptor1",
+        "name": "Locking the shed",
+        "locationId": "island",
+        "actorIds": [
+          "raptor1",
+          "raptor2"
+        ],
+        "start": 704,
+        "end": 738
+      },
+      {
+        "id": "t24-trex",
+        "name": "Kitchen chase",
+        "locationId": "island",
+        "actorIds": [
+          "trex"
+        ],
+        "start": 738,
+        "end": 772
+      },
+      {
+        "id": "t24-malcolm",
+        "name": "Kitchen chase",
+        "locationId": "island",
+        "actorIds": [
+          "malcolm",
+          "hammond"
+        ],
+        "start": 738,
+        "end": 772
+      },
+      {
+        "id": "t24-grant",
+        "name": "Kitchen chase",
+        "locationId": "island",
+        "actorIds": [
+          "grant",
+          "sattler"
+        ],
+        "start": 738,
+        "end": 772
+      },
+      {
+        "id": "t24-raptor1",
+        "name": "Kitchen chase",
+        "locationId": "island",
+        "actorIds": [
+          "raptor1",
+          "kids",
+          "raptor2"
+        ],
+        "start": 738,
+        "end": 772
+      },
+      {
+        "id": "t24-raptor3",
+        "name": "Kitchen chase",
+        "locationId": "island",
+        "actorIds": [
+          "raptor3"
+        ],
+        "start": 738,
+        "end": 772
+      },
+      {
+        "id": "t25-trex",
+        "name": "A raptor is trapped in the freezer",
+        "locationId": "island",
+        "actorIds": [
+          "trex"
+        ],
+        "start": 772,
+        "end": 797
+      },
+      {
+        "id": "t25-malcolm",
+        "name": "A raptor is trapped in the freezer",
+        "locationId": "island",
+        "actorIds": [
+          "malcolm",
+          "hammond"
+        ],
+        "start": 772,
+        "end": 797
+      },
+      {
+        "id": "t25-grant",
+        "name": "A raptor is trapped in the freezer",
+        "locationId": "island",
+        "actorIds": [
+          "grant",
+          "sattler"
+        ],
+        "start": 772,
+        "end": 797
+      },
+      {
+        "id": "t25-raptor1",
+        "name": "A raptor is trapped in the freezer",
+        "locationId": "island",
+        "actorIds": [
+          "raptor1",
+          "kids",
+          "raptor2"
+        ],
+        "start": 772,
+        "end": 797
+      },
+      {
+        "id": "t25-raptor3",
+        "name": "A raptor is trapped in the freezer",
+        "locationId": "island",
+        "actorIds": [
+          "raptor3"
+        ],
+        "start": 772,
+        "end": 797
+      },
+      {
+        "id": "t26-trex",
+        "name": "Leaving the kitchen",
+        "locationId": "island",
+        "actorIds": [
+          "trex"
+        ],
+        "start": 797,
+        "end": 828
+      },
+      {
+        "id": "t26-malcolm",
+        "name": "Leaving the kitchen",
+        "locationId": "island",
+        "actorIds": [
+          "malcolm",
+          "hammond"
+        ],
+        "start": 797,
+        "end": 828
+      },
+      {
+        "id": "t26-grant",
+        "name": "Leaving the kitchen",
+        "locationId": "island",
+        "actorIds": [
+          "grant",
+          "sattler"
+        ],
+        "start": 797,
+        "end": 828
+      },
+      {
+        "id": "t26-kids",
+        "name": "Leaving the kitchen",
+        "locationId": "island",
+        "actorIds": [
+          "kids"
+        ],
+        "start": 797,
+        "end": 828
+      },
+      {
+        "id": "t26-raptor3",
+        "name": "Leaving the kitchen",
+        "locationId": "island",
+        "actorIds": [
+          "raptor3"
+        ],
+        "start": 797,
+        "end": 828
+      },
+      {
+        "id": "t26-raptor1",
+        "name": "Leaving the kitchen",
+        "locationId": "island",
+        "actorIds": [
+          "raptor1"
+        ],
+        "start": 797,
+        "end": 828
+      },
+      {
+        "id": "t27-trex",
+        "name": "The third raptor escapes",
+        "locationId": "island",
+        "actorIds": [
+          "trex"
+        ],
+        "start": 828,
+        "end": 860
+      },
+      {
+        "id": "t27-malcolm",
+        "name": "The third raptor escapes",
+        "locationId": "island",
+        "actorIds": [
+          "malcolm",
+          "hammond"
+        ],
+        "start": 828,
+        "end": 860
+      },
+      {
+        "id": "t27-grant",
+        "name": "The third raptor escapes",
+        "locationId": "island",
+        "actorIds": [
+          "grant"
+        ],
+        "start": 828,
+        "end": 860
+      },
+      {
+        "id": "t27-sattler",
+        "name": "The third raptor escapes",
+        "locationId": "island",
+        "actorIds": [
+          "sattler"
+        ],
+        "start": 828,
+        "end": 860
+      },
+      {
+        "id": "t27-kids",
+        "name": "The third raptor escapes",
+        "locationId": "island",
+        "actorIds": [
+          "kids"
+        ],
+        "start": 828,
+        "end": 860
+      },
+      {
+        "id": "t27-raptor3",
+        "name": "The third raptor escapes",
+        "locationId": "island",
+        "actorIds": [
+          "raptor3"
+        ],
+        "start": 828,
+        "end": 860
+      },
+      {
+        "id": "t27-raptor1",
+        "name": "The third raptor escapes",
+        "locationId": "island",
+        "actorIds": [
+          "raptor1"
+        ],
+        "start": 828,
+        "end": 860
+      },
+      {
+        "id": "t28-trex",
+        "name": "Surrounded by raptors",
+        "locationId": "island",
+        "actorIds": [
+          "trex"
+        ],
+        "start": 860,
+        "end": 895
+      },
+      {
+        "id": "t28-malcolm",
+        "name": "Surrounded by raptors",
+        "locationId": "island",
+        "actorIds": [
+          "malcolm",
+          "hammond"
+        ],
+        "start": 860,
+        "end": 895
+      },
+      {
+        "id": "t28-kids",
+        "name": "Surrounded by raptors",
+        "locationId": "island",
+        "actorIds": [
+          "kids",
+          "grant",
+          "sattler"
+        ],
+        "start": 860,
+        "end": 895
+      },
+      {
+        "id": "t28-raptor3",
+        "name": "Surrounded by raptors",
+        "locationId": "island",
+        "actorIds": [
+          "raptor3"
+        ],
+        "start": 860,
+        "end": 895
+      },
+      {
+        "id": "t28-raptor1",
+        "name": "Surrounded by raptors",
+        "locationId": "island",
+        "actorIds": [
+          "raptor1"
+        ],
+        "start": 860,
+        "end": 895
+      },
+      {
+        "id": "t29-trex",
+        "name": "Retreat to the lobby",
+        "locationId": "island",
+        "actorIds": [
+          "trex"
+        ],
+        "start": 895,
+        "end": 920
+      },
+      {
+        "id": "t29-malcolm",
+        "name": "Retreat to the lobby",
+        "locationId": "island",
+        "actorIds": [
+          "malcolm",
+          "hammond"
+        ],
+        "start": 895,
+        "end": 920
+      },
+      {
+        "id": "t29-raptor1",
+        "name": "Retreat to the lobby",
+        "locationId": "island",
+        "actorIds": [
+          "raptor1",
+          "kids",
+          "grant",
+          "sattler",
+          "raptor3"
+        ],
+        "start": 895,
+        "end": 920
+      },
+      {
+        "id": "t30-trex",
+        "name": "T. rex intervenes",
+        "locationId": "island",
+        "actorIds": [
+          "trex",
+          "raptor1",
+          "kids",
+          "grant",
+          "sattler",
+          "raptor3"
+        ],
+        "start": 920,
+        "end": 941
+      },
+      {
+        "id": "t30-malcolm",
+        "name": "T. rex intervenes",
+        "locationId": "island",
+        "actorIds": [
+          "malcolm",
+          "hammond"
+        ],
+        "start": 920,
+        "end": 941
+      },
+      {
+        "id": "t31-trex",
+        "name": "The raptors are killed",
+        "locationId": "island",
+        "actorIds": [
+          "trex"
+        ],
+        "start": 941,
+        "end": 960
+      },
+      {
+        "id": "t31-malcolm",
+        "name": "The raptors are killed",
+        "locationId": "island",
+        "actorIds": [
+          "malcolm",
+          "hammond"
+        ],
+        "start": 941,
+        "end": 960
+      },
+      {
+        "id": "t31-kids",
+        "name": "The raptors are killed",
+        "locationId": "island",
+        "actorIds": [
+          "kids",
+          "grant",
+          "sattler"
+        ],
+        "start": 941,
+        "end": 960
+      },
+      {
+        "id": "t32-trex",
+        "name": "Helicopter evacuation",
+        "locationId": "island",
+        "actorIds": [
+          "trex"
+        ],
+        "start": 960,
+        "end": 1000
+      },
+      {
+        "id": "t32-kids",
+        "name": "Helicopter evacuation",
+        "locationId": "island",
+        "actorIds": [
+          "kids",
+          "grant",
+          "sattler",
+          "malcolm",
+          "hammond"
+        ],
+        "start": 960,
+        "end": 1000
+      }
+    ]
+  },
+  "settings": {
+    "baseLineWidth": 2,
+    "innerGapFactor": 6,
+    "outerGapMinFactor": 8,
+    "presentation": "print"
+  },
+  "edits": [
+    {
+      "id": "blocking",
+      "type": "placement",
+      "slots": {
+        "t01-trex": -17.0,
+        "t01-malcolm": -3.0,
+        "t01-grant": 1.0,
+        "t01-gennaro": 10.0,
+        "t01-muldoon": 12.0,
+        "t01-raptor1": -8.0,
+        "t02-trex": -17.0,
+        "t02-malcolm": -3.0,
+        "t02-grant": 1.0,
+        "t02-hammond": 11.0,
+        "t02-muldoon": 13.0,
+        "t02-raptor1": -8.0,
+        "t03-trex": -17.0,
+        "t03-malcolm": -2.0,
+        "t03-grant": 1.0,
+        "t03-muldoon": 13.0,
+        "t03-raptor1": -8.0,
+        "t04-trex": -17.0,
+        "t04-malcolm": -1.0,
+        "t04-grant": 1.0,
+        "t04-kids": 10.0,
+        "t04-muldoon": 13.0,
+        "t04-raptor1": -8.0,
+        "t05-trex": -17.0,
+        "t05-malcolm": 5.0,
+        "t05-kids": 11.0,
+        "t05-muldoon": 13.0,
+        "t05-raptor1": -8.0,
+        "t06-trex": -17.0,
+        "t06-malcolm": -2.0,
+        "t06-kids": 11.0,
+        "t06-muldoon": 13.0,
+        "t06-raptor1": -8.0,
+        "t07-trex": -17.0,
+        "t07-malcolm": -2.0,
+        "t07-kids": 4.0,
+        "t07-arnold": 13.0,
+        "t07-raptor1": -8.0,
+        "t08-trex": -17.0,
+        "t08-malcolm": -2.0,
+        "t08-hammond": 5.0,
+        "t08-muldoon": 8.0,
+        "t08-arnold": 13.0,
+        "t08-raptor1": -8.0,
+        "t09-trex": -17.0,
+        "t09-malcolm": -2.0,
+        "t09-hammond": 7.0,
+        "t09-arnold": 13.0,
+        "t09-nedry": 20.0,
+        "t09-raptor1": -8.0,
+        "t10-trex": -17.0,
+        "t10-malcolm": -2.0,
+        "t10-sattler": 5.0,
+        "t10-hammond": 11.0,
+        "t10-arnold": 13.0,
+        "t10-nedry": 20.0,
+        "t10-raptor1": -8.0,
+        "t11-trex": -17.0,
+        "t11-malcolm": -2.0,
+        "t11-sattler": 9.0,
+        "t11-hammond": 11.0,
+        "t11-arnold": 13.0,
+        "t11-nedry": 20.0,
+        "t11-raptor1": -6.0,
+        "t12-trex": -17.0,
+        "t12-sattler": 9.0,
+        "t12-hammond": 11.0,
+        "t12-arnold": 13.0,
+        "t12-nedry": 20.0,
+        "t12-raptor1": -6.0,
+        "t13-trex": -17.0,
+        "t13-malcolm": -14.0,
+        "t13-grant": -20.0,
+        "t13-sattler": 8.0,
+        "t13-hammond": 12.0,
+        "t13-nedry": 20.0,
+        "t13-raptor1": -6.0,
+        "t14-trex": -17.0,
+        "t14-malcolm": -14.0,
+        "t14-grant": -20.0,
+        "t14-hammond": 12.0,
+        "t14-nedry": 20.0,
+        "t14-raptor1": -6.0,
+        "t15-trex": -15.0,
+        "t15-grant": -20.0,
+        "t15-hammond": 12.0,
+        "t15-dilophosaurus": 19.0,
+        "t15-raptor1": -6.0,
+        "t16-trex": -17.0,
+        "t16-malcolm": -14.0,
+        "t16-grant": -20.0,
+        "t16-hammond": 12.0,
+        "t16-raptor1": -6.0,
+        "t17-trex": -17.0,
+        "t17-malcolm": 9.0,
+        "t17-hammond": 12.0,
+        "t17-raptor3": -3.0,
+        "t17-raptor1": -7.0,
+        "t18-trex": -17.0,
+        "t18-malcolm": 9.0,
+        "t18-grant": -15.0,
+        "t18-hammond": 12.0,
+        "t18-raptor3": -3.0,
+        "t18-raptor1": -7.0,
+        "t19-trex": -17.0,
+        "t19-malcolm": 9.0,
+        "t19-grant": -12.0,
+        "t19-hammond": 12.0,
+        "t19-raptor3": 0.0,
+        "t19-raptor1": -7.0,
+        "t20-trex": -17.0,
+        "t20-malcolm": 11.0,
+        "t20-kids": -11.0,
+        "t20-sattler": 8.0,
+        "t20-raptor3": 0.0,
+        "t20-raptor1": -7.0,
+        "t21-trex": -17.0,
+        "t21-malcolm": 11.0,
+        "t21-kids": -11.0,
+        "t21-raptor3": 2.0,
+        "t21-muldoon": 6.0,
+        "t21-raptor1": -7.0,
+        "t22-trex": -17.0,
+        "t22-malcolm": 11.0,
+        "t22-kids": -11.0,
+        "t22-raptor3": 2.0,
+        "t22-raptor1": -7.0,
+        "t23-trex": -17.0,
+        "t23-malcolm": 11.0,
+        "t23-grant": -2.0,
+        "t23-raptor3": 2.0,
+        "t23-kids": -11.0,
+        "t23-raptor1": -7.0,
+        "t24-trex": -17.0,
+        "t24-malcolm": 11.0,
+        "t24-grant": 1.0,
+        "t24-raptor1": -7.0,
+        "t24-raptor3": 3.5,
+        "t25-trex": -17.0,
+        "t25-malcolm": 11.0,
+        "t25-grant": 1.0,
+        "t25-raptor1": -7.0,
+        "t25-raptor3": 4.0,
+        "t26-trex": -17.0,
+        "t26-malcolm": 11.0,
+        "t26-grant": 1.0,
+        "t26-kids": -3.0,
+        "t26-raptor3": 4.0,
+        "t26-raptor1": -7.0,
+        "t27-trex": -17.0,
+        "t27-malcolm": 11.0,
+        "t27-grant": 1.0,
+        "t27-sattler": -1.0,
+        "t27-kids": -3.0,
+        "t27-raptor3": 6.0,
+        "t27-raptor1": -7.0,
+        "t28-trex": -17.0,
+        "t28-malcolm": 11.0,
+        "t28-kids": 0.0,
+        "t28-raptor3": 6.0,
+        "t28-raptor1": -7.0,
+        "t29-trex": -17.0,
+        "t29-malcolm": 11.0,
+        "t29-raptor1": -2.0,
+        "t30-trex": -3.0,
+        "t30-malcolm": 11.0,
+        "t31-trex": -10.0,
+        "t31-malcolm": 11.0,
+        "t31-kids": -1.0,
+        "t32-trex": -10.0,
+        "t32-kids": 8.0
+      },
+      "nameTimes": {
+        "trex": [
+          316,
+          705
+        ],
+        "grant": [
+          275,
+          662
+        ],
+        "malcolm": [
+          486,
+          794
+        ],
+        "sattler": [
+          486
+        ],
+        "muldoon": [
+          494
+        ],
+        "arnold": [
+          450
+        ],
+        "kids": [
+          675
+        ],
+        "hammond": [
+          731
+        ],
+        "raptor3": [
+          626
+        ]
+      }
+    },
+    {
+      "id": "attack",
+      "type": "label",
+      "text": "Attack on cars",
+      "sessionId": "t12-trex",
+      "anchor": {
+        "type": "point",
+        "time": 370,
+        "y": -231.60000000000002
+      },
+      "size": 13,
+      "color": "#32383C"
+    },
+    {
+      "id": "chase",
+      "type": "label",
+      "text": "Faster!",
+      "sessionId": "t15-trex",
+      "anchor": {
+        "type": "point",
+        "time": 491,
+        "y": -109.19999999999999
+      },
+      "size": 13,
+      "color": "#32383C"
+    },
+    {
+      "id": "flock",
+      "type": "label",
+      "text": "Gallimimus",
+      "sessionId": "t17-trex",
+      "anchor": {
+        "type": "point",
+        "time": 575,
+        "y": -235.79999999999998
+      },
+      "size": 13,
+      "color": "#32383C"
+    },
+    {
+      "id": "nedry-eaten",
+      "type": "label",
+      "text": "Nedry killed",
+      "sessionId": "t15-dilophosaurus",
+      "anchor": {
+        "type": "point",
+        "time": 554,
+        "y": 240
+      },
+      "size": 13,
+      "color": "#32383C"
+    },
+    {
+      "id": "shed",
+      "type": "label",
+      "text": "Shed",
+      "sessionId": "t20-raptor3",
+      "anchor": {
+        "type": "point",
+        "time": 628,
+        "y": 42.0
+      },
+      "size": 13,
+      "color": "#32383C"
+    },
+    {
+      "id": "clever",
+      "type": "label",
+      "text": "“Clever girl”",
+      "sessionId": "t22-raptor1",
+      "anchor": {
+        "type": "point",
+        "time": 648,
+        "y": -102.84
+      },
+      "size": 13,
+      "color": "#32383C"
+    },
+    {
+      "id": "locked",
+      "type": "label",
+      "text": "Locked in",
+      "sessionId": "t23-raptor3",
+      "anchor": {
+        "type": "point",
+        "time": 715,
+        "y": 64.79999999999998
+      },
+      "size": 13,
+      "color": "#32383C"
+    },
+    {
+      "id": "kitchen",
+      "type": "label",
+      "text": "Kitchen chase",
+      "sessionId": "t24-raptor1",
+      "anchor": {
+        "type": "point",
+        "time": 793,
+        "y": -108.60000000000001
+      },
+      "size": 13,
+      "color": "#32383C"
+    },
+    {
+      "id": "freezer",
+      "type": "label",
+      "text": "Locked up",
+      "sessionId": "t25-raptor1",
+      "anchor": {
+        "type": "point",
+        "time": 761,
+        "y": -37.20000000000002
+      },
+      "size": 13,
+      "color": "#32383C"
+    },
+    {
+      "id": "escape",
+      "type": "label",
+      "text": "Escape",
+      "sessionId": "t27-raptor3",
+      "anchor": {
+        "type": "point",
+        "time": 805,
+        "y": 90.0
+      },
+      "size": 13,
+      "color": "#32383C"
+    },
+    {
+      "id": "hall",
+      "type": "label",
+      "text": "Visitor Center",
+      "sessionId": "t30-trex",
+      "anchor": {
+        "type": "point",
+        "time": 992,
+        "y": -39.60000000000001
+      },
+      "size": 13,
+      "color": "#32383C"
+    }
+  ]
+}
